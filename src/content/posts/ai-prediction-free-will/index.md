@@ -2,7 +2,7 @@
 title: "AI가 내 선택을 맞히면 자유의지는 사라질까?"
 description: "AI가 취향과 다음 선택을 맞혔을 때, 예측의 성공과 자유의지의 상실을 구분해 봅니다. 흄의 관점과 카페의 작은 선택으로 살펴봅니다."
 slug: "ai-prediction-free-will"
-publishedAt: "2026-11-29T18:18:06.770835+00:00"
+publishedAt: "2026-11-29T18:32:22Z"
 track: "tech_column"
 subtype: "opinion"
 category: "ai_philosophy"
