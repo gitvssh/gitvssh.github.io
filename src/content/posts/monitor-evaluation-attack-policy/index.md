@@ -2,7 +2,7 @@
 title: "AI 감시자의 점수는 누가 시험하느냐에 달렸다"
 description: "같은 AI 감시자도 공격 테스트의 생성 방식과 최적화에 따라 누락률이 달라졌습니다. 실험 조건과 실제 운영 신뢰성을 구분합니다."
 slug: "monitor-evaluation-attack-policy"
-publishedAt: "2026-11-28T06:38:52.983686+00:00"
+publishedAt: "2026-11-29T09:10:24Z"
 track: "paper"
 subtype: "empirical"
 tags: ["AI 안전", "에이전트 평가", "모니터링"]
