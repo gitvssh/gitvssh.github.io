@@ -2,7 +2,7 @@
 title: "FoxBrain의 ‘세계 2위’, 어떤 시험에서 나온 결과일까"
 description: "FoxBrain v2.1의 대만 평가 순위가 뜻하는 범위와 한국어 업무·자체 서버 도입 전에 확인할 조건을 살펴봅니다."
 slug: "foxbrain-local-benchmark-scope"
-publishedAt: "2026-11-28T00:16:49.114585+00:00"
+publishedAt: "2026-11-28T01:59:34Z"
 track: "news"
 subtype: "announcement_analysis"
 tags: ["언어 모델", "AI 평가", "현지화"]
