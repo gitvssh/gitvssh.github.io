@@ -2,7 +2,7 @@
 title: "Clipstral 공개, 문장으로 사진과 영상을 함께 찾는다"
 description: "Mistral Clipstral의 사진·영상·문장 검색 원리와 공개 가중치, 전처리 및 운영 조건을 살펴봅니다."
 slug: "clipstral-shared-media-search"
-publishedAt: "2026-12-01T00:11:41.038090Z"
+publishedAt: "2026-12-01T00:22:00Z"
 track: "news"
 subtype: "release_announcement"
 tags: ["임베딩", "멀티모달", "검색"]
