@@ -2,7 +2,7 @@
 title: "RAG 문서 평가, 반복보다 먼저 확인할 것"
 description: "검색 문서를 반복 평가하면 RAG 답이 더 정확해질까요? 문서 선택과 반복 평가의 효과를 나눈 연구에서 추가 호출을 결정할 기준을 살펴봅니다."
 slug: "rag-single-pass-assessment"
-publishedAt: "2026-12-01T06:17:25.177339+00:00"
+publishedAt: "2026-12-01T06:30:28Z"
 track: "paper"
 subtype: "empirical"
 tags: ["RAG", "검색", "LLM 평가"]
