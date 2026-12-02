@@ -2,7 +2,7 @@
 title: "AI가 더 잘해도 직접 배울 이유가 있을까?"
 description: "AI가 완성곡을 만들어도 직접 기타를 배우고 싶은 이유는 남습니다. 아리스토텔레스의 습관과 실천을 통해 결과물을 얻는 일과 능력을 기르는 일을 나눠 봅니다."
 slug: "ai-learning-practice-value"
-publishedAt: "2026-12-02T18:21:04.020939+00:00"
+publishedAt: 2026-12-02T18:35:28Z
 track: "tech_column"
 subtype: "opinion"
 category: "ai_philosophy"
