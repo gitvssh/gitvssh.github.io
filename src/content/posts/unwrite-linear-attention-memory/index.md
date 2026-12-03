@@ -2,7 +2,7 @@
 title: "AI 기억을 빨리 지우려면, 읽을 때 준비해야 한다"
 description: "선형 어텐션에 섞인 기록을 빠르게 지우는 Unwrite. 읽을 때 준비하는 비용과 삭제 때 얻는 속도, 근사와 적용 범위를 살펴봅니다."
 slug: "unwrite-linear-attention-memory"
-publishedAt: "2026-12-03T06:14:05.794159+00:00"
+publishedAt: "2026-12-03T06:26:31Z"
 track: "paper"
 subtype: "systems"
 tags: ["선형 어텐션", "AI 메모리", "머신 언러닝"]
