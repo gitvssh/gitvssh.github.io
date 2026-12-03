@@ -2,7 +2,7 @@
 title: "AI 암호 연구 뒤 NSA가 재촉한 전환, 지금 확인할 것은?"
 description: "NSA의 암호 전환 권고와 미국·영국의 위협 평가를 구분하고, 장비 구매와 교체 가능성을 살펴봅니다."
 slug: "nsa-pqc-transition-ai-discoveries"
-publishedAt: "2026-12-03T00:09:54.033255Z"
+publishedAt: "2026-12-03T00:22:07Z"
 track: "news"
 subtype: "announcement_analysis"
 tags: ["AI", "보안", "암호"]
