@@ -2,7 +2,7 @@
 title: "OpenAI 기후 진정이 UN에 묻는 책임과 정보 공개"
 description: "OpenAI 기후 진정의 제출 사실과 배출량 추정, UN 전문가의 대응 절차를 구분해 살펴봅니다."
 slug: "openai-climate-un-complaint"
-publishedAt: "2026-12-04T00:20:03.458683Z"
+publishedAt: "2026-12-04T00:31:27Z"
 track: "news"
 subtype: "announcement_analysis"
 tags: ["AI", "OpenAI", "기후", "거버넌스"]
