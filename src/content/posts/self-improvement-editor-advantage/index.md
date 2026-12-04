@@ -2,7 +2,7 @@
 title: "스스로 고친 AI, 다음 수정도 더 잘할까"
 description: "자기 수정으로 과제 성적이 오른 AI는 다음 수정도 더 잘할까요? 같은 대상을 고치게 한 실험으로 편집 능력과 생성 토큰 비용을 나눠 봅니다."
 slug: "self-improvement-editor-advantage"
-publishedAt: "2026-12-04T06:18:33.552145+00:00"
+publishedAt: "2026-12-04T06:31:23Z"
 track: "paper"
 subtype: "empirical"
 tags: ["AI 에이전트", "자기개선", "평가"]
