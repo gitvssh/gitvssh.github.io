@@ -2,7 +2,7 @@
 title: "AI의 거절은 언제 나를 위한 걸까?"
 description: "AI의 거절이 보호인지 과한 간섭인지 어떻게 판단할까요? 밀의 자유론을 렌즈로 삼아 거절의 이유와 설명, 다음 선택의 여지를 살펴봅니다."
 slug: "ai-refusal-care-autonomy"
-publishedAt: "2026-12-05T18:14:12.881563+00:00"
+publishedAt: 2026-12-05T18:25:10Z
 track: "tech_column"
 subtype: "opinion"
 category: "ai_philosophy"
