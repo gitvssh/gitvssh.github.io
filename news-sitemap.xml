@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://blog.damecasol.com/posts/dumfries-house-ai-human-accountability/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>3분만에 만화로 보는 IT</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T00:27:40.000Z</news:publication_date>
+      <news:title>덤프리스 하우스 AI 원칙, 인간의 책임은 어떻게 확인할까</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://blog.damecasol.com/posts/openai-climate-un-complaint/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>3분만에 만화로 보는 IT</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T00:31:27.000Z</news:publication_date>
+      <news:title>OpenAI 기후 진정이 UN에 묻는 책임과 정보 공개</news:title>
+    </news:news>
+  </url>
+</urlset>
