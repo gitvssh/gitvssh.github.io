@@ -2,7 +2,7 @@
 title: "덤프리스 하우스 AI 원칙, 인간의 책임은 어떻게 확인할까"
 description: "덤프리스 하우스 AI 원칙의 목적과 참여 범위를 살펴보고, 인간의 책임을 운영에서 확인할 질문으로 바꿔 봅니다."
 slug: "dumfries-house-ai-human-accountability"
-publishedAt: "2026-12-05T00:17:12.864856Z"
+publishedAt: "2026-12-05T00:27:40Z"
 track: "news"
 subtype: "announcement_analysis"
 tags: ["AI", "거버넌스", "인간 통제"]
