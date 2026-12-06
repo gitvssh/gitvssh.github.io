@@ -2,7 +2,7 @@
 title: "OpenAI·Anthropic, 암호 전환을 2027년 상반기로 앞당긴다"
 description: "OpenAI와 Anthropic의 양자내성암호 전환 계획을 살펴보고, 목표 일정과 실제 적용 상태를 구분합니다."
 slug: "openai-anthropic-pqc-migration-plan"
-publishedAt: "2026-12-06T00:10:50.957273Z"
+publishedAt: "2026-12-06T00:21:48Z"
 track: "news"
 subtype: "announcement_analysis"
 tags: ["AI", "OpenAI", "Anthropic", "보안"]
