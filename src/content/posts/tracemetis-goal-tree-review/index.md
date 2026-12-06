@@ -2,7 +2,7 @@
 title: "AI 작업 로그, 시간순으로만 읽어야 할까"
 description: "긴 에이전트 로그를 목적별 목표 트리로 묶는 TraceMetis를 살펴봅니다. 연구 방법과 사용자 평가, 원문 근거를 남겨야 하는 이유를 정리합니다."
 slug: "tracemetis-goal-tree-review"
-publishedAt: "2026-12-06T06:04:27.447364+00:00"
+publishedAt: "2026-12-06T06:16:15Z"
 track: "paper"
 subtype: "systems"
 tags: ["AI 에이전트", "관측성", "평가"]
