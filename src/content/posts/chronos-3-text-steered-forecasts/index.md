@@ -2,7 +2,7 @@
 title: "Chronos-3, 수요 예측에 운영 메모를 더하다"
 description: "Chronos-3가 과거 수치와 운영 메모를 함께 쓰는 방식, 공개 기능과 실행 조건을 살펴봅니다."
 slug: "chronos-3-text-steered-forecasts"
-publishedAt: "2026-12-07T00:14:35.391085Z"
+publishedAt: "2026-12-07T00:27:37Z"
 track: "news"
 subtype: "release_announcement"
 tags: ["AI", "Amazon", "시계열", "수요 예측"]
