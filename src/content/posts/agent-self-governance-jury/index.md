@@ -2,7 +2,7 @@
 title: "AI의 잘못을 신고한 뒤, 누가 바로잡을까"
 description: "AI 에이전트 집단에 철회와 제재 도구를 주면 무엇이 달라질까요? 모의 수학 연구에서 확인한 복구 효과와 담합, 독립 심사의 한계를 읽습니다."
 slug: "agent-self-governance-jury"
-publishedAt: "2026-12-07T06:11:08.719585+00:00"
+publishedAt: "2026-12-07T06:23:14Z"
 track: "paper"
 subtype: "empirical"
 tags: ["AI 에이전트", "거버넌스", "평가"]
