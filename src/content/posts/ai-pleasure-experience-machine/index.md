@@ -2,7 +2,7 @@
 title: "AI와 놀며 느낀 즐거움은 가짜일까?"
 description: "AI와 즐겁게 논 시간도 내 삶의 일부입니다. 노직의 경험 기계를 통해 즐거운 느낌과 실제로 이루고 싶은 일을 나눠 봅니다."
 slug: "ai-pleasure-experience-machine"
-publishedAt: "2026-12-08T18:17:10.615247+00:00"
+publishedAt: 2026-12-08T18:28:56Z
 track: "tech_column"
 subtype: "opinion"
 category: "ai_philosophy"
