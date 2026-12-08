@@ -2,7 +2,7 @@
 title: "Meta Muse, EU 출시에서 짚어볼 구매 전 승인"
 description: "Meta Muse의 EU 출시와 구매 전 승인, 앱 연결 및 개인정보 설정을 살펴봅니다."
 slug: "meta-muse-eu-user-approval"
-publishedAt: "2026-12-08T00:14:43.995028Z"
+publishedAt: "2026-12-08T00:25:22Z"
 track: "news"
 subtype: "release_announcement"
 tags: ["AI", "Meta", "AI 에이전트", "개인정보"]
