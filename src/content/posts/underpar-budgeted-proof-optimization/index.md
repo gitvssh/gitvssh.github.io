@@ -2,7 +2,7 @@
 title: "AI가 증명을 줄여도, 채택은 검사가 결정한다"
 description: "UnderPar는 Lean 증명 수정안을 어떻게 검사하고 채택할까요? 반복 대화의 캐시 활용과 모델 예산, 전체 계산 비용의 차이를 살펴봅니다."
 slug: "underpar-budgeted-proof-optimization"
-publishedAt: "2026-12-08T06:19:08.178826+00:00"
+publishedAt: "2026-12-08T06:32:47Z"
 track: "paper"
 subtype: "systems"
 tags: ["AI 에이전트", "형식 검증", "최적화"]
