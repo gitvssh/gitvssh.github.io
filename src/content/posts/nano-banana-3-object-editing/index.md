@@ -2,7 +2,7 @@
 title: "Nano Banana 3, 그림 전체 대신 한 부분씩 고친다"
 description: "Nano Banana 3의 부분 편집과 레이어 분리, Gemini·Flow의 제공 조건을 살펴봅니다."
 slug: "nano-banana-3-object-editing"
-publishedAt: "2026-12-09T00:11:12.275836Z"
+publishedAt: "2026-12-09T00:22:17Z"
 track: "news"
 subtype: "release_announcement"
 tags: ["AI", "Google", "이미지 생성", "이미지 편집"]
