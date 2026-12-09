@@ -2,7 +2,7 @@
 title: "AI가 고친 문서, 저장된 파일로 채점한다"
 description: "OfficeRL은 저장된 문서의 편집 조건을 검사해 에이전트를 학습시킵니다. 학습 과제 검증, 외부 평가 결과와 문서 품질의 한계를 살펴봅니다."
 slug: "officerl-file-verification"
-publishedAt: "2026-12-09T06:20:00.114937+00:00"
+publishedAt: "2026-12-09T06:31:05Z"
 track: "paper"
 subtype: "systems"
 tags: ["AI 에이전트", "강화학습", "문서 편집"]
