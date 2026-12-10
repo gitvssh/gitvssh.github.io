@@ -2,7 +2,7 @@
 title: "AI가 찾은 이상 징후, 얼마나 많이 뒤진 결과일까"
 description: "SQL이 정확해도 많은 조건 중 고른 발견은 우연일 수 있습니다. 데이터 분석 AI의 다중검정 문제와 SignalGuard 비교 실험의 한계를 살펴봅니다."
 slug: "multiplicity-amnesia-data-agents"
-publishedAt: "2026-12-10T06:15:37.811726+00:00"
+publishedAt: "2026-12-10T06:27:26Z"
 track: "paper"
 subtype: "empirical"
 tags: ["AI 에이전트", "데이터 분석", "SQL", "통계"]
