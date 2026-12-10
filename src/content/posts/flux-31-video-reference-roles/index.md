@@ -2,7 +2,7 @@
 title: "FLUX 3.1 Video, 사진·움직임·소리에 역할을 나눈다"
 description: "FLUX 3.1 Video의 참고 자료별 역할 지정과 입력 제한, HD 참고 영상 가격을 살펴봅니다."
 slug: "flux-31-video-reference-roles"
-publishedAt: "2026-12-10T00:12:00.950657Z"
+publishedAt: "2026-12-10T00:25:50Z"
 track: "news"
 subtype: "release_announcement"
 tags: ["AI", "FLUX", "영상 생성", "멀티모달"]
