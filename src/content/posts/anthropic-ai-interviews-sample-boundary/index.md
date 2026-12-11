@@ -2,7 +2,7 @@
 title: "Anthropic AI 인터뷰, 49만 응답을 읽는 기준"
 description: "Anthropic AI 인터뷰의 주요 결과와 자발적 참여 표본을 읽는 기준을 살펴봅니다."
 slug: "anthropic-ai-interviews-sample-boundary"
-publishedAt: "2026-12-11T00:08:43.615948Z"
+publishedAt: "2026-12-11T00:21:51Z"
 track: "news"
 subtype: "research_news"
 tags: ["AI", "Anthropic", "이용자 조사"]
