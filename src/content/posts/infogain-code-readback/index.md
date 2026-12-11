@@ -2,7 +2,7 @@
 title: "AI가 코드를 짜기 전, 무엇을 되물어야 할까"
 description: "InfoGain은 코드 초안의 동작을 보여 주며 숨은 가정을 확인합니다. 한 번의 질문이 도움을 준 사례와 실험 결과의 한계를 살펴봅니다."
 slug: "infogain-code-readback"
-publishedAt: "2026-12-11T06:15:54.301449+00:00"
+publishedAt: "2026-12-11T06:26:52Z"
 track: "paper"
 subtype: "empirical"
 tags: ["AI 에이전트", "코드 생성", "요구사항"]
