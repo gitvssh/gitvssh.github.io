@@ -2,7 +2,7 @@
 title: "AI가 매긴 점수가 내 가치까지 말해 줄까?"
 description: "AI에게 받은 낮은 평가가 내 가치까지 말해 줄까요? 칸트의 존엄을 렌즈로 삼아 과제의 평가와 사람에 대한 존중을 구분합니다."
 slug: "ai-score-human-dignity"
-publishedAt: "2026-12-12T09:15:33.427891+00:00"
+publishedAt: 2026-12-12T09:28:29Z
 track: "tech_column"
 subtype: "opinion"
 category: "ai_philosophy"
