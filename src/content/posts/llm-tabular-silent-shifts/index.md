@@ -2,7 +2,7 @@
 title: "AI의 답은 바뀌었는데, 입력 오류 경고는 없었다"
 description: "이상한 표 입력으로 AI의 예측이 바뀌어도 경고가 없을 수 있습니다. 입력 검사 지시의 효과와 오경고 한계를 논문과 만화로 살펴봅니다."
 slug: "llm-tabular-silent-shifts"
-publishedAt: "2026-12-12T06:19:27.415200+00:00"
+publishedAt: "2026-12-12T06:30:49Z"
 track: "paper"
 subtype: "empirical"
 tags: ["LLM", "데이터 품질", "입력 검증"]
