@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://blog.damecasol.com/posts/gpt-63-astra-audio-video/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>3분만에 만화로 보는 IT</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:19:59.000Z</news:publication_date>
+      <news:title>GPT-6.3 Astra, 소리와 동작을 함께 읽다</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://blog.damecasol.com/posts/anthropic-ai-interviews-sample-boundary/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>3분만에 만화로 보는 IT</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T00:21:51.000Z</news:publication_date>
+      <news:title>Anthropic AI 인터뷰, 49만 응답을 읽는 기준</news:title>
+    </news:news>
+  </url>
+</urlset>
