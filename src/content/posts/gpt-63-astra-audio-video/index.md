@@ -2,7 +2,7 @@
 title: "GPT-6.3 Astra, 소리와 동작을 함께 읽다"
 description: "GPT-6.3 Astra의 소리·영상 이해 변화와 API 입력 경로, 파일 제한을 살펴봅니다."
 slug: "gpt-63-astra-audio-video"
-publishedAt: "2026-12-12T00:09:18.970118Z"
+publishedAt: "2026-12-12T00:19:59Z"
 track: "news"
 subtype: "release_announcement"
 tags: ["AI", "OpenAI", "멀티모달"]
