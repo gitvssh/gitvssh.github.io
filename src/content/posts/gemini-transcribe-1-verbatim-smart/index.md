@@ -2,7 +2,7 @@
 title: "Gemini Transcribe 1, 원문과 정리본을 나누다"
 description: "Gemini Transcribe 1의 발화 보존·정리 모드와 실시간·녹음 전사 조건, 가격을 살펴봅니다."
 slug: "gemini-transcribe-1-verbatim-smart"
-publishedAt: "2026-12-13T00:16:52.930181Z"
+publishedAt: "2026-12-13T00:32:57Z"
 track: "news"
 subtype: "release_announcement"
 tags: ["AI", "Google", "음성 인식"]
