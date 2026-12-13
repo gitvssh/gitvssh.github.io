@@ -2,7 +2,7 @@
 title: "AI가 일을 끝내도, 규칙을 지켰다는 뜻은 아니다"
 description: "작업을 마친 AI도 호출 범위와 데이터 전달 규칙을 어길 수 있습니다. SafeTree·SafeNom 연구의 결과와 적용 한계를 만화로 살펴봅니다."
 slug: "agent-policy-call-scope"
-publishedAt: "2026-12-13T06:15:07.613544+00:00"
+publishedAt: "2026-12-13T06:29:24Z"
 track: "paper"
 subtype: "empirical"
 tags: ["AI 에이전트", "정책 준수", "실행 검증"]
