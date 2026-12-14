@@ -2,7 +2,7 @@
 title: "AI에게 말을 바꿨을 때, 무엇까지 되돌려야 할까"
 description: "AI가 변경을 취소할 때는 값이 정해진 이유도 필요합니다. Keep the Receipts 연구의 상태 복원 방법과 평가 조건을 만화로 읽습니다."
 slug: "dialogue-revision-justification"
-publishedAt: "2026-12-14T06:12:57.772381+00:00"
+publishedAt: "2026-12-14T06:27:36Z"
 track: "paper"
 subtype: "empirical"
 tags: ["AI 에이전트", "에이전트 메모리", "대화 상태"]
