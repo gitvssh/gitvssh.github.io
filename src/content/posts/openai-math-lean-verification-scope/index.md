@@ -2,7 +2,7 @@
 title: "OpenAI 수학 원고, Lean 검증은 어디까지 왔나"
 description: "OpenAI의 수학 원고 공개와 Lean 검증 기록을 읽으며 통과·실패·진행 중 결과와 명제의 의미를 구분합니다."
 slug: "openai-math-lean-verification-scope"
-publishedAt: "2026-12-14T00:17:34.679274Z"
+publishedAt: "2026-12-14T00:28:37Z"
 track: "news"
 subtype: "research_news"
 tags: ["AI", "OpenAI", "형식 검증"]
