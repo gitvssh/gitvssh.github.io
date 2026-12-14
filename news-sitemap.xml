@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://blog.damecasol.com/posts/openai-math-lean-verification-scope/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>3분만에 만화로 보는 IT</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T00:28:37.000Z</news:publication_date>
+      <news:title>OpenAI 수학 원고, Lean 검증은 어디까지 왔나</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://blog.damecasol.com/posts/gemini-transcribe-1-verbatim-smart/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>3분만에 만화로 보는 IT</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T00:32:57.000Z</news:publication_date>
+      <news:title>Gemini Transcribe 1, 원문과 정리본을 나누다</news:title>
+    </news:news>
+  </url>
+</urlset>
