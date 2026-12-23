@@ -2,7 +2,7 @@
 title: "AI가 만든 코드, 다음 기능까지 버틸까"
 description: "AI가 기능 하나를 완성했다고 해서 그 위에 다음 기능도 안전하게 쌓을 수 있는 것은 아닙니다."
 slug: "tasks-to-projects-retained-functionality"
-publishedAt: "2026-12-23T07:40:09Z"
+publishedAt: "2026-12-23T07:53:28Z"
 track: "paper"
 subtype: "survey"
 tags: ["AI 에이전트", "코딩 에이전트", "평가"]
