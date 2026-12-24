@@ -2,7 +2,7 @@
 title: "DeepSeek Flash 1214, 병렬 호출과 컴퓨터 조작의 변화"
 description: "컴퓨터 조작은 모델이 다음 행동을 고르고, 클라이언트가 클릭·입력·스크롤을 실행한 뒤 결과를 돌려주는 과정입니다."
 slug: "deepseek-flash-1214-parallel-computer-use"
-publishedAt: "2026-12-24T00:16:28.454861+00:00"
+publishedAt: "2026-12-24T00:27:42Z"
 track: "news"
 subtype: "announcement_analysis"
 tags: ["AI 모델", "AI 코딩 도구", "벤치마크"]
