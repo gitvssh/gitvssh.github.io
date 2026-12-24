@@ -2,7 +2,7 @@
 title: "AI에게 옳고 그름까지 물어도 될까?"
 description: "AI의 도덕적 조언을 어떻게 받아들여야 할까요? 이유와 빠진 당사자의 사정, 결정을 바꿀 조건을 함께 살펴봅니다."
 slug: "ai-moral-advice-understanding"
-publishedAt: "2026-12-24T09:10:41.887392Z"
+publishedAt: "2026-12-24T09:24:04Z"
 track: "tech_column"
 subtype: "opinion"
 category: "ai_philosophy"
