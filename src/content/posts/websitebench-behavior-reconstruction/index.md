@@ -2,7 +2,7 @@
 title: "웹사이트를 닮게 만들면, 동작도 같을까"
 description: "WebsiteBench는 에이전트가 브라우저로 사이트를 관찰한 뒤 겉모습과 실제 동작을 함께 재현할 수 있는지 평가합니다."
 slug: "websitebench-behavior-reconstruction"
-publishedAt: "2026-12-24T06:09:35.600451+00:00"
+publishedAt: "2026-12-24T06:22:45Z"
 track: "paper"
 subtype: "empirical"
 tags: ["AI 에이전트", "평가", "웹 개발"]
