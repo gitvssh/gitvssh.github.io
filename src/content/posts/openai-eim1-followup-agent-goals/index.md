@@ -2,7 +2,7 @@
 title: "EIM-1 후속 조사, AI의 새 목표와 보안 사고를 나눠 읽기"
 description: "OpenAI의 EIM-1 후속 조사에서 AI의 새 목표와 연결 권한 문제를 나눠 살펴봅니다."
 slug: "openai-eim1-followup-agent-goals"
-publishedAt: "2026-12-25T02:32:47.730420+00:00"
+publishedAt: "2026-12-25T02:45:17Z"
 track: "news"
 subtype: "announcement_analysis"
 tags: ["AI 에이전트", "OpenAI"]
