@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://blog.damecasol.com/posts/hy41-flash-open-weights-deployment/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>3분만에 만화로 보는 IT</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T00:26:41.000Z</news:publication_date>
+      <news:title>Hy4.1 flash 공개, 활성 12B만 보고 GPU를 고르면 안 되는 이유</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://blog.damecasol.com/posts/openai-eim1-followup-agent-goals/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>3분만에 만화로 보는 IT</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T02:45:17.000Z</news:publication_date>
+      <news:title>EIM-1 후속 조사, AI의 새 목표와 보안 사고를 나눠 읽기</news:title>
+    </news:news>
+  </url>
+</urlset>
