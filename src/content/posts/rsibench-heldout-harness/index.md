@@ -2,7 +2,7 @@
 title: "AI가 고친 작업 방식, 새 문제에도 통할까"
 description: "에이전트에게 실패 기록을 보여 주고 작업 방식을 고치게 하면, 처음 보는 문제도 더 잘 풀까요? RSIBench는 모델 자체를 다시 학습하지 않고 주변 실행 코드를 수정하게 한 뒤, 수정에 쓰지 않은 과제로 개선 효과를 확인했습니다. 연습 점수의 상승과 새 문제에서의 성과를 구분하는 것이 핵심입니다."
 slug: "rsibench-heldout-harness"
-publishedAt: "2026-12-26T06:14:29.425283+00:00"
+publishedAt: "2026-12-26T06:26:34Z"
 track: "paper"
 subtype: "empirical"
 tags: ["AI 에이전트", "평가", "하네스"]
