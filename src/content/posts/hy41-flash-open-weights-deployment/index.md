@@ -2,7 +2,7 @@
 title: "Hy4.1 flash 공개, 활성 12B만 보고 GPU를 고르면 안 되는 이유"
 description: "Hy4.1 flash 공개 가중치의 규모와 실제 배포 조건을 구분하고, 활성 매개변수와 실행 메모리가 다른 이유를 알아봅니다."
 slug: "hy41-flash-open-weights-deployment"
-publishedAt: "2026-12-26T00:14:47.898857+00:00"
+publishedAt: "2026-12-26T00:26:41Z"
 track: "news"
 subtype: "announcement_analysis"
 tags: ["AI", "Tencent", "MoE"]
