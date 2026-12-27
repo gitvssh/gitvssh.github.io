@@ -2,7 +2,7 @@
 title: "AI 요약에서 빠진 사람의 말"
 description: "AI 요약의 정확성과 빠진 목소리는 어떻게 다를까요? 프리커의 철학과 요약 연구를 바탕으로 함께 결정하기 전에 확인할 질문을 살펴봅니다."
 slug: "ai-summary-missing-voices"
-publishedAt: "2026-12-27T09:13:02Z"
+publishedAt: "2026-12-27T09:25:23Z"
 track: "tech_column"
 subtype: "opinion"
 category: "ai_philosophy"
