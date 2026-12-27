@@ -2,7 +2,7 @@
 title: "같은 AI, 다른 칩에서 답이 달라지는 이유"
 description: "같은 모델과 질문을 넣었는데 GPU와 NPU에서 답이 달라지면 어디부터 봐야 할까요? NumericBridge는 실행 조건을 맞춘 뒤 계산이 처음 어긋나는 지점을 찾아, 수정 결과를 원래 작업으로 다시 확인하는 프레임워크입니다. 칩의 정밀도뿐 아니라 가중치 로딩과 데이터 배치 방식도 점검 대상으로 삼습니다."
 slug: "numericbridge-cross-stack-errors"
-publishedAt: "2026-12-27T06:21:08.241911+00:00"
+publishedAt: "2026-12-27T06:34:04Z"
 track: "paper"
 subtype: "systems"
 tags: ["GPU", "NPU", "수치 오차"]
