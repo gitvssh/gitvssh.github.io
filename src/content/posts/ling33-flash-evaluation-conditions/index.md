@@ -2,7 +2,7 @@
 title: "Ling-3.3-flash 공개, 성능표의 평가 조건도 달라졌다"
 description: "Ling-3.3-flash 공개 소식과 평가 과제·채점 기준의 수정 내역을 살펴보고, 성능표를 비교할 때 확인할 조건을 정리합니다."
 slug: "ling33-flash-evaluation-conditions"
-publishedAt: "2026-12-27T00:16:14Z"
+publishedAt: "2026-12-27T00:30:01Z"
 track: "news"
 subtype: "announcement_analysis"
 tags: ["AI", "Ling", "Benchmark"]
