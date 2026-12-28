@@ -2,7 +2,7 @@
 title: "정답을 낸 SQL에도 빠진 조건이 있다"
 description: "AI가 만든 SQL이 정답과 같은 행을 골라도, 질문의 조건을 제대로 옮겼다고 확신하기는 어렵습니다. 기존 데이터에서는 조건 하나를 빼도 결과가 우연히 같을 수 있거든요."
 slug: "text-to-sql-boundary-tests"
-publishedAt: "2026-12-28T06:14:48.833604+00:00"
+publishedAt: "2026-12-28T06:29:04Z"
 track: "paper"
 subtype: "theoretical"
 tags: ["SQL", "Text-to-SQL", "평가"]
