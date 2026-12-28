@@ -2,7 +2,7 @@
 title: "HBM4E 양산 시작, AI 서버에 쓰이기까지 남은 단계"
 description: "HBM4E의 생산 시작과 고객사 검증·제품 공급을 구분하고, 메모리 사양을 AI 서비스 성능과 연결할 때 필요한 조건을 알 수 있습니다."
 slug: "hbm4e-production-customer-qualification"
-publishedAt: "2026-12-28T00:19:32.853718+00:00"
+publishedAt: "2026-12-28T00:35:22Z"
 track: news
 subtype: announcement_analysis
 audience: general
