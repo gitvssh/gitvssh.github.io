@@ -2,7 +2,7 @@
 title: "의심스러운 AI만 검사할 때 놓치는 오류"
 description: "AI 에이전트의 행동을 전부 확인할 수 없다면, 의심 점수가 높은 것부터 살피는 게 합리적으로 보입니다. 하지만 전체 오류를 더 많이 찾아도 어떤 종류의 오류는 거의 검사하지 못할 수 있습니다."
 slug: "audit-starvation-type-coverage"
-publishedAt: "2026-12-29T06:19:42Z"
+publishedAt: "2026-12-29T06:37:31Z"
 track: "paper"
 subtype: "empirical"
 tags: ["AI 에이전트", "평가", "모니터링"]
