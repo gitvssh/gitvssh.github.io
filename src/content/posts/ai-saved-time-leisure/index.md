@@ -2,7 +2,7 @@
 title: "AI로 아낀 시간은 왜 다시 바빠질까?"
 description: "AI로 일을 빨리 끝내도 여유가 생기지 않는 이유를 시간 절약과 여가의 차이에서 살펴봅니다. 아리스토텔레스의 질문으로 남은 시간을 어디에 쓸지 생각합니다."
 slug: "ai-saved-time-leisure"
-publishedAt: "12/30/2026 09:33:20"
+publishedAt: "2026-12-30T09:33:20Z"
 track: "tech_column"
 subtype: "opinion"
 category: "ai_philosophy"
