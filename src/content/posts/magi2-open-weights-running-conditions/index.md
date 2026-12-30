@@ -2,7 +2,7 @@
 title: "MAGI-2 가중치 공개, 실행 전에 확인할 두 가지"
 description: "MAGI-2의 가중치 공개와 실제 실행 가능성을 구분하고, 장비 요구사항과 상업 이용 조건을 확인할 수 있습니다."
 slug: "magi2-open-weights-running-conditions"
-publishedAt: "2026-12-30T00:19:32.273506+00:00"
+publishedAt: "2026-12-30T00:34:34Z"
 track: news
 subtype: release_announcement
 audience: builder
