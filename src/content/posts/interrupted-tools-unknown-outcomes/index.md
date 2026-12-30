@@ -2,7 +2,7 @@
 title: "AI 작업을 멈췄는데 다시 실행하면 왜 위험할까"
 description: "AI 에이전트의 응답을 멈췄어도 서버에 맡긴 작업은 계속될 수 있습니다. 결과를 받지 못했다는 이유로 같은 요청을 다시 보내면, 배포나 유료 작업이 두 번 실행될 수 있죠."
 slug: "interrupted-tools-unknown-outcomes"
-publishedAt: "2026-12-30T06:22:02Z"
+publishedAt: "2026-12-30T06:34:20Z"
 track: "paper"
 subtype: "empirical"
 tags: ["AI 에이전트", "신뢰성", "MCP"]
