@@ -2,7 +2,7 @@
 title: "AI의 선택지 밖으로 나가는 사람들"
 description: "AI 에이전트가 내민 선택지에 사람이 어떻게 답할지 평가하려면, 어느 항목을 고르는지만 봐서는 부족합니다. 직접 다른 답을 쓰거나 아무것도 고르지 않는 행동까지 살펴야 하죠."
 slug: "clarifying-questions-menu-exit"
-publishedAt: "2026-12-31T06:18:19Z"
+publishedAt: "2026-12-31T06:30:54Z"
 track: "paper"
 subtype: "empirical"
 tags: ["AI 에이전트", "LLM", "벤치마크"]
