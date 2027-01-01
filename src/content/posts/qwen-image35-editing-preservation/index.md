@@ -2,7 +2,7 @@
 title: "Qwen-Image-3.5, 고칠 부분과 남길 부분을 나누는 이미지 편집"
 description: "Qwen-Image-3.5의 반복 편집·참조 이미지·투명 배경 기능과 이용 조건을 구분하고, 실제 작업에서 보존할 요소를 정할 수 있습니다."
 slug: "qwen-image35-editing-preservation"
-publishedAt: "2027-01-01T00:08:12.613165+00:00"
+publishedAt: "2027-01-01T00:19:10Z"
 track: news
 subtype: announcement_analysis
 audience: builder
