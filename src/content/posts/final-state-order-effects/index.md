@@ -2,7 +2,7 @@
 title: "정답률에 가려진 AI의 순서 효과"
 description: "AI가 같은 문제를 두 번 맞혔다면 상태를 안정적으로 이해했다고 봐도 될까요? 최종 결과가 같은 두 작업 이력을 줬는데 정답을 지지하는 정도가 달라진다면, 정답률만으로는 그 차이를 발견하기 어렵습니다."
 slug: "final-state-order-effects"
-publishedAt: "2027-01-01T06:19:40Z"
+publishedAt: "2027-01-01T06:32:24Z"
 track: "paper"
 subtype: "empirical"
 tags: ["LLM", "멀티모달", "AI 평가"]
