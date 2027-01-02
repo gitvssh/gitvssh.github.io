@@ -2,7 +2,7 @@
 title: "AI 비서의 완료 보고를 믿으려면"
 description: "PersonalOSWorld는 여러 날 이어지는 작업에서 부분 진척과 안전한 전체 완료를 구분합니다. 승인 이력과 실제 결과를 함께 평가하는 이유를 살펴봅니다."
 slug: "personalosworld-persistent-steward"
-publishedAt: "2027-01-02T06:15:27Z"
+publishedAt: "2027-01-02T06:28:22Z"
 track: "paper"
 subtype: "empirical"
 tags: ["AI 에이전트", "컴퓨터 사용", "AI 평가"]
