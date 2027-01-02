@@ -2,7 +2,7 @@
 title: "Apodex Flash 1.0 출시, 성적표는 어느 버전일까?"
 description: "과학 연구용 Apodex Flash 1.0이 API로 공개됐습니다. 출시 전 평가와 현재 모델의 차이, 요금과 긴 출력의 조건을 살펴봅니다."
 slug: "apodex-flash-evaluation-checkpoint"
-publishedAt: "2027-01-02T00:15:53.417043+00:00"
+publishedAt: "2027-01-02T00:28:32Z"
 track: news
 subtype: announcement_analysis
 audience: builder
