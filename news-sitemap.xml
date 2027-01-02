@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://blog.damecasol.com/posts/apodex-flash-evaluation-checkpoint/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>3분만에 만화로 보는 IT</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T00:28:32.000Z</news:publication_date>
+      <news:title>Apodex Flash 1.0 출시, 성적표는 어느 버전일까?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://blog.damecasol.com/posts/qwen-image35-editing-preservation/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>3분만에 만화로 보는 IT</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T00:19:10.000Z</news:publication_date>
+      <news:title>Qwen-Image-3.5, 고칠 부분과 남길 부분을 나누는 이미지 편집</news:title>
+    </news:news>
+  </url>
+</urlset>
